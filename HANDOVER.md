@@ -43,7 +43,7 @@ Static HTML site, Arabic is the main language. 38 pages per language (76 indexab
 - Without JavaScript the link still opens WhatsApp with the message, without a code.
 - Sales must log the code from each chat in NASA/HubSpot so chats can be tied to paying brands.
 
-## Speed (Lighthouse mobile, 27 Dec, measured before the chat box change: 100 on home AR/EN; all 14 templates pass. Re-run before launch)
+## Speed (Lighthouse mobile, 27 Dec, re-run with the chat box on a local server: 100 for performance, best practices and SEO on 7 pages: home AR/EN, pricing, Salla, DKNY, cost guide, industries; LCP 0.8 s, CLS 0)
 Do not undo: inlined CSS (no render-blocking stylesheet); self-hosted fonts with `font-display: swap` and the preloads in each page head; CSS-only motion (transform/opacity); `content-visibility: auto` on off-screen sections (not on the story band, it breaks the pinned phone); videos `preload="none"`, playing muted only when on screen; images with width and height set.
 
 ## Case study videos
