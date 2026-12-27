@@ -1,0 +1,41 @@
+# HeyMoon
+
+> HeyMoon (هاي مون) is an AI influencer marketing platform for online stores in Saudi Arabia, the UAE and Kuwait. A brand pastes its store link, HeyMoon's agents build a full creator campaign, and the sales are guaranteed.
+
+Key facts:
+- First campaign: 3,750 SAR in Saudi Arabia ($1,000 elsewhere). Covers creator fees, ad spend and campaign management.
+- Guarantee: the first campaign brings at least its price in sales (1X), or the difference is refunded in cash. Gross sales are counted; returns are not deducted. No conditions on the brand.
+- Next campaigns: 7,500 SAR with 2X guaranteed (15,000 SAR in sales), then 11,250 SAR with 3X guaranteed (33,750 SAR in sales). Bigger budgets go through a bigger-brands process.
+- Creators are selected by HeyMoon's AI on sales performance, not follower count. Brands do not pick creators.
+- Sales are measured with a discount code per creator plus a direct store connection (Salla, Zid, Shopify, Magento and more).
+- Fit: any online store with more than 5,000 monthly visitors.
+- Markets: Saudi Arabia, United Arab Emirates, Kuwait.
+- Contact: WhatsApp +966 53 123 7257.
+- HeyMoon is a product of MoonTech Ltd (DIFC, Dubai, registration CL8346). Company email: info@moontech.ae
+- Privacy policy: https://heymoon.ai/en/privacy
+
+## Main pages (Arabic)
+- [Home](https://heymoon.ai/)
+- [How it works](https://heymoon.ai/ar/how-it-works)
+- [Pricing and guarantee](https://heymoon.ai/ar/pricing)
+- [Case studies](https://heymoon.ai/ar/case-studies)
+- [FAQ](https://heymoon.ai/ar/faq)
+
+## Main pages (English)
+- [Home](https://heymoon.ai/en)
+- [How it works](https://heymoon.ai/en/how-it-works)
+- [Pricing and guarantee](https://heymoon.ai/en/pricing)
+- [Case studies](https://heymoon.ai/en/case-studies)
+- [FAQ](https://heymoon.ai/en/faq)
+
+## Case studies
+- [DKNY: 3 phases in 5 weeks](https://heymoon.ai/en/case-studies/dkny)
+- [Maison Safqa: $30K in tracked revenue](https://heymoon.ai/en/case-studies/maison-safqa)
+- [Rightbite: from a $1K to a $60K phase](https://heymoon.ai/en/case-studies/rightbite)
+
+## More
+- [Integrations](https://heymoon.ai/en/integrations)
+- [Countries](https://heymoon.ai/en/countries)
+- [Industries](https://heymoon.ai/en/industries)
+- [Guides](https://heymoon.ai/en/guides)
+- [Glossary](https://heymoon.ai/en/glossary)

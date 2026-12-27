@@ -1,0 +1,42 @@
+{
+ "ar": {
+  "label": "رابط متجرك، اسم حسابك، أو ما تحتاجه",
+  "cta": "ابدأ",
+  "hints": [
+   "yourstore.com",
+   "@yourhandle",
+   "اسأل HeyMoon أي شيء"
+  ],
+  "invalid": "اكتب رابط متجرك، اسم حسابك، أو ما تحتاجه.",
+  "soon": "HeyMoon لصنّاع المحتوى يفتح قريبًا.",
+  "sample": {
+   "brand": "علامة تجارية",
+   "creator": "صانع محتوى",
+   "store": "أقرأ {{v}} الآن: منتجاتك، أسعارك، ومن يشتري منك. خطة حملتك هي الخطوة التالية.",
+   "handle": "أراجع {{v}}: جمهورك، منشوراتك الأخيرة، وما تبيعه. بعدها أعرض عليك الحملات المناسبة لك.",
+   "creatorReply": "أهلًا بك. ما اسم حسابك على Instagram أو TikTok؟ سأراجع ملفك وأعرض عليك الحملات المناسبة.",
+   "words": "يسعدني أن أساعدك. ما رابط متجرك؟ سأقرأ ما تبيعه وأجيبك من هناك."
+  },
+  "note": "ردود للتوضيح فقط، لتبيّن أين يذهب كل إدخال. الوكلاء الحقيقيون يردّون داخل المحادثة."
+ },
+ "en": {
+  "label": "Your store link, your handle, or what you need",
+  "cta": "Start",
+  "hints": [
+   "yourstore.com",
+   "@yourhandle",
+   "Ask HeyMoon anything"
+  ],
+  "invalid": "Type your store link, your handle, or what you need.",
+  "soon": "HeyMoon for creators opens soon.",
+  "sample": {
+   "brand": "Brand",
+   "creator": "Creator",
+   "store": "Reading {{v}} now: your products, your prices and who buys from you. Your campaign plan is next.",
+   "handle": "Checking {{v}}: your audience, your recent posts and what they sell. Then I'll show you the campaigns that fit.",
+   "creatorReply": "Welcome. What is your Instagram or TikTok handle? I'll check your profile and show you the campaigns that fit.",
+   "words": "Happy to help. What is your store link? I'll read what you sell and answer from there."
+  },
+  "note": "Sample replies, to show where each entry goes. The real agents answer in the chat."
+ }
+}
