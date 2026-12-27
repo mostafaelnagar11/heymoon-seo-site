@@ -112,4 +112,6 @@ Content lives in `source/content*.py`; `python3 build.py` writes `dist/prod` and
 - `preview/` is the same site with relative links. Double-click `preview/index.html` (Arabic) or `preview/en.html` (English) to browse it offline with all images and videos. Do not deploy `preview/`.
 
 ## Design polish (27 Dec 2026)
-Look only: the wording and HTML structure of every page are unchanged. All fixes are in the last block of `source/site.css` ("design polish"), plus one asset: `assets/video/rightbite-1.webp` was squashed and is now in its true proportions.
+Look only: the wording and HTML structure of every page are unchanged. All fixes are in the last block of `source/site.css` ("design polish"), plus two cover images: `assets/video/rightbite-1.webp` (was squashed) and `assets/video/dkny-1.webp`, both now clean frames from the same clips.
+
+The campaign clips and the "How it works" steps sit in one phone mockup, an iPhone 18 Pro in silver drawn in CSS from Apple's published front view. No image files and no HTML changes.
