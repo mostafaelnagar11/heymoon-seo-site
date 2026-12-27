@@ -17,7 +17,14 @@
    "creatorReply": "أهلًا بك. ما اسم حسابك على Instagram أو TikTok؟ سأراجع ملفك وأعرض عليك الحملات المناسبة.",
    "words": "يسعدني أن أساعدك. ما رابط متجرك؟ سأقرأ ما تبيعه وأجيبك من هناك."
   },
-  "note": "ردود للتوضيح فقط، لتبيّن أين يذهب كل إدخال. الوكلاء الحقيقيون يردّون داخل المحادثة."
+  "note": "ردود للتوضيح فقط، لتبيّن أين يذهب كل إدخال. الوكلاء الحقيقيون يردّون داخل المحادثة.",
+  "try": "جرّب مثالًا",
+  "chips": [
+   "أحتاج صنّاع محتوى لمتجري",
+   "أنا صانعة محتوى وأبغى أنضم",
+   "كيف يعمل؟",
+   "كم التكلفة؟"
+  ]
  },
  "en": {
   "label": "Your store link, your handle, or what you need",
@@ -37,6 +44,13 @@
    "creatorReply": "Welcome. What is your Instagram or TikTok handle? I'll check your profile and show you the campaigns that fit.",
    "words": "Happy to help. What is your store link? I'll read what you sell and answer from there."
   },
-  "note": "Sample replies, to show where each entry goes. The real agents answer in the chat."
+  "note": "Sample replies, to show where each entry goes. The real agents answer in the chat.",
+  "try": "Try one",
+  "chips": [
+   "I need creators for my store",
+   "I am a creator and I want to join",
+   "How does it work?",
+   "How much does it cost?"
+  ]
  }
 }

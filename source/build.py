@@ -56,7 +56,6 @@ AR, EN = "ar", "en"
 T = {
  AR: dict(start="ابدأ", login="تسجيل الدخول", other="English", other_lang=EN, menu="القائمة", arrow="←",
    placeholder="yourstore.com", input_label="رابط متجرك أو اسم علامتك",
-   ticks=["مبيعات مضمونة، أو الفرق يرجع لك كاش", "بلا نماذج ولا بريف تكتبه", "ربط مباشر مع سلة وزد"],
    terms_pre="بالمتابعة، فإنك توافق على ", terms="الشروط والأحكام",
    close_h="لا تخسر ريال ثاني على المشاهير. <em>احجز أول حملة مضمونة.</em>", close_p="شاركنا رابط متجرك، وخلال ثواني تشوف خطتك ورقم مبيعاتك المضمون. وإذا ما وصلناه، الفرق يرجع لك كاش. خلي مبيعاتك توصل القمر.",
    related="صفحات ذات صلة", faq_h="أسئلة شائعة", home="الرئيسية", tagline="خل مبيعاتك توصل القمر",
@@ -94,7 +93,6 @@ T = {
  ),
  EN: dict(start="Start", login="Login", other="العربية", other_lang=AR, menu="Menu", arrow="→",
    placeholder="yourstore.com", input_label="Your store link or brand name",
-   ticks=["Guaranteed sales, or the difference back in cash", "No forms, no brief to write", "Connects straight to Salla and Zid"],
    terms_pre="By continuing, you agree to the ", terms="Terms and Conditions",
    close_h="Stop losing money on creators. <em>Book your guaranteed first campaign.</em>", close_p="Paste your store link and see your plan and guaranteed sales in seconds. If we miss it, the difference comes back in cash. Take your sales to the moon.",
    related="Related pages", faq_h="Frequently asked questions", home="Home", tagline="Take your sales to the moon.",
@@ -176,14 +174,14 @@ def chatbar(c, idx, compact=False):
     if prev:
         data["sample"] = k["sample"]
         sample = f'''<template><div class="cb-sample" role="status"><p class="cb-who"><b dir="ltr"><i></i><span data-a></span></b><span class="cb-tag" data-w></span></p><p class="cb-q" dir="auto" data-q></p><p class="cb-r" data-r></p><p class="cb-note">{k["note"]}</p></div></template>'''
-    ticks = "".join(f"<li>{x}</li>" for x in t["ticks"])
+    chips = "".join(f'<li><button type="button">{x}</button></li>' for x in k["chips"])
     ico = lambda m, size, d: f'<svg data-m="{m}" data-on="{str(m == "store").lower()}" width="{size}" height="{size}" viewBox="0 0 256 256" fill="currentColor"><path d="{d}"/></svg>'
     return f'''<form class="chat{' compact' if compact else ''}" action="{'#' if prev else '/'}" method="get" novalidate data-hm-chat-start data-position="{'closing' if idx == 9 else 'hero'}" data-message="false" data-invalid="false" data-copy="{esc(json.dumps(data, ensure_ascii=False))}">
 <div class="cb"><span class="cb-ic" aria-hidden="true">{ico("store", 19, _G)}<span data-m="handle" data-on="false">@</span>{ico("words", 19, _S)}</span>
 <label class="sr" for="{fid}">{k['label']}</label>
 <textarea id="{fid}" name="store" rows="2" placeholder=" " dir="{'rtl' if c.lang == AR else 'ltr'}" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="{fid}-msg"></textarea><p class="cb-hint" aria-hidden="true"><span data-hint>{k['hints'][0]}</span><span class="cb-caret"></span></p>
 <button class="cb-send" type="submit" aria-label="{k['cta']}" disabled><svg width="18" height="18" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="{_U}"/></svg></button></div>
-<div class="cb-under"><p class="cb-msg" id="{fid}-msg" role="alert"></p><ul class="ticks">{ticks}</ul></div>
+<div class="cb-under"><p class="cb-msg" id="{fid}-msg" role="alert"></p><div class="cb-try"><p>{k["try"]}</p><ul>{chips}</ul></div></div>
 <p class="fine">{t['terms_pre']}<a href="{c.link('terms')}">{t['terms']}</a>.</p>{sample}</form>'''
 
 MOON = '<span class="moon" aria-hidden="true"></span>'

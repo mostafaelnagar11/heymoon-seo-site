@@ -10,7 +10,7 @@ Static HTML site, Arabic is the main language. 38 pages per language (76 indexab
    - UAE visitors on an Arabic page get a **302** to the matching `/en` page: IP only (no user-agent rules), first visit only, store the language in a cookie once they use the switch, keep the full query string (UTMs, gclid), never redirect away from `/en`. Saudi and everyone else: no redirect.
 3. **Keep the ad landing pages**: `/lp/*` stays live exactly as today. It is not linked, not in the sitemap or llms.txt. robots.txt blocks `/lp/` for named search and AI bots only; **AdsBot-Google is not named on purpose** so Google Ads keeps crawling.
 4. **Cache**: files under `/assets/` and `/og/` with `Cache-Control: public, max-age=31536000, immutable`. HTML short-cached. Gzip or Brotli on.
-5. **Chat box**: this build uses the chat box from the current HeyMoon landing (`heymoon-landing`, `src/site/shell/Field.tsx`), not the store-link bar v7.9 came with. It is in the hero and at the end of every commercial page (`form[data-hm-chat-start]`, `textarea[name="store"]`). It takes a store link, a handle or plain words.
+5. **Chat box**: this build uses the chat box from the current HeyMoon landing (`heymoon-landing`, `src/site/shell/Field.tsx`), not the store-link bar v7.9 came with. It is in the hero and at the end of every commercial page (`form[data-hm-chat-start]`, `textarea[name="store"]`). It takes a store link, a handle or plain words. Under it are the four "Try one" pills from heymoon.ai, in place of the v7.9 ticks; a tap writes the text into the box and does not send it.
    - Wire it to the existing HeyMoon chat start: listen on `document` for `hm:chat-start` and call `preventDefault()` to take over. `event.detail` has `kind` (`store`, `handle`, `creator`, `words`), `value` (cleaned), `raw`, `position` (`hero` or `closing`) and `page_path`.
    - Until it is wired, a store link or plain words submit to `/?store=...` and do not open a chat; a handle or a creator gets the "opens soon" line, as on the landing.
    - Keep UTMs and click IDs (gclid, fbclid, ttclid, ScCid) through to HubSpot/NASA, and fire the existing chat-start event with `page_path` and `position`.
@@ -110,3 +110,6 @@ Content lives in `source/content*.py`; `python3 build.py` writes `dist/prod` and
 ## Opening the pages on your computer
 - `prod/` is for the server. Its links start with `/assets/...`, so images, videos and logos only load when served from a web server at the domain root (for example `cd prod && python3 -m http.server`, then open http://localhost:8000). Double-clicking a file in `prod/` shows text without media. This is expected.
 - `preview/` is the same site with relative links. Double-click `preview/index.html` (Arabic) or `preview/en.html` (English) to browse it offline with all images and videos. Do not deploy `preview/`.
+
+## Design polish (27 Dec 2026)
+Look only: the wording and HTML structure of every page are unchanged. All fixes are in the last block of `source/site.css` ("design polish"), plus one asset: `assets/video/rightbite-1.webp` was squashed and is now in its true proportions.

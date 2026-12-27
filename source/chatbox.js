@@ -43,6 +43,7 @@ F.forEach(function(f){
   var ev=new CustomEvent("hm:chat-start",{bubbles:true,cancelable:true,detail:{kind:r.kind,value:r.value,raw:ta.value,position:f.dataset.position,page_path:location.pathname}});
   if(!f.dispatchEvent(ev)){e.preventDefault();return}
   if(r.kind==="handle"||r.kind==="creator"){e.preventDefault();say(c.soon)}});
+ f.querySelectorAll(".cb-try button").forEach(function(b){b.addEventListener("click",function(){ta.value=b.textContent;say("");sync();ta.focus()})});
  sync();
 });
 })();
