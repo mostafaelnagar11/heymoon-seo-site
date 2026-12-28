@@ -115,3 +115,6 @@ Content lives in `source/content*.py`; `python3 build.py` writes `dist/prod` and
 Look only: the wording and HTML structure of every page are unchanged. All fixes are in the last block of `source/site.css` ("design polish"), plus two cover images: `assets/video/rightbite-1.webp` (was squashed) and `assets/video/dkny-1.webp`, both now clean frames from the same clips.
 
 The campaign clips and the "How it works" steps sit in one phone mockup, an iPhone 18 Pro in silver drawn in CSS from Apple's published front view. No image files and no HTML changes.
+
+## Price ladder (28 Dec 2026)
+The ladder has a fourth card ("Fourth and beyond", budget chosen by the brand, target set together) and new wording, in Arabic and English, on all 32 pages that show it. Unlike the design polish, this changes copy and HTML: `b_ladder()` and the `ladder_*` texts in `source/build.py`. `llms.txt` says the same.

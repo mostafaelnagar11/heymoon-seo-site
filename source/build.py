@@ -59,12 +59,13 @@ T = {
    terms_pre="بالمتابعة، فإنك توافق على ", terms="الشروط والأحكام",
    close_h="لا تخسر ريال ثاني على المشاهير. <em>احجز أول حملة مضمونة.</em>", close_p="شاركنا رابط متجرك، وخلال ثواني تشوف خطتك ورقم مبيعاتك المضمون. وإذا ما وصلناه، الفرق يرجع لك كاش. خلي مبيعاتك توصل القمر.",
    related="صفحات ذات صلة", faq_h="أسئلة شائعة", home="الرئيسية", tagline="خل مبيعاتك توصل القمر",
-   ladder_h="أول حملة بـ 3,750 ريال، <em>ومبيعاتها مضمونة</em>",
-   ladder_sub="تدفع 3,750 ريال، وترجع لك 3,750 ريال مبيعات على الأقل. وكل حملة بعدها يكبر الضمان: ضعفين، ثم ثلاثة أضعاف.",
+   ladder_h="أول حملة بـ 3,750 ريال.<br><em>ومبيعات مضمونة.</em>",
+   ladder_sub="تدفع 3,750 ريال، وترجع لك مبيعات بـ 3,750 ريال على الأقل. وكل حملة بعدها يكبر الضمان: 2X ثم 3X. ومن الحملة الرابعة، ما فيه سقف.",
    ladder=[("الحملة الأولى", "3,750 ريال", "3,750 ريال", "1X", 33), ("الحملة الثانية", "7,500 ريال", "15,000 ريال", "2X", 66), ("الحملة الثالثة", "11,250 ريال", "33,750 ريال", "3X", 100)],
-   ladder_total="لو كمّلت الثلاث حملات: تدفع 22,500 ريال، ومبيعاتك المضمونة 52,500 ريال.",
+   ladder_moon=("الحملة الرابعة وما بعدها", "الميزانية", "أنت تحددها", "مبيعاتك", "توصل القمر", "نبنيها معك، ونحدد الهدف سوا."),
+   ladder_total="شغّل أول ثلاث حملات: تدفع 22,500 ريال، ومبيعاتك المضمونة 52,500 ريال.",
    pay="تدفع", guaranteed="مبيعات مضمونة",
-   ladder_note="إذا ما جابت أول حملة 3,750 ريال مبيعات، نرجّع لك الفرق كاش. ميزانية أكبر؟ نشتغل معك بمسار العلامات الكبيرة.",
+   ladder_note="إذا جابت أول حملة مبيعات أقل من 3,750 ريال، نرجع لك الفرق كاش. ومن الحملة الرابعة، نحدد الخطة والهدف معك.",
    inc_h="وش تشمل كل حملة؟", inc=["أجور المشاهير", "ميزانية الإعلانات", "اختيار المشاهير بالذكاء الاصطناعي", "كود خصم لكل مشهور", "ربط مباشر مع متجرك لحساب كل طلب", "إدارة الحملة من أولها لآخرها"],
    sells_h="تسويق المشاهير، بس صار <em>يبيع.</em>", sells_sub="ولا ريال يروح على مشهور ما يبيع.",
    sells=[("نختار اللي يبيع، مو اللي مشهور", "عدد المتابعين ما يدفع فواتيرك. الذكاء الاصطناعي يختار المشاهير اللي جمهورهم يشتري منتجات مثل منتجك."),
@@ -96,12 +97,13 @@ T = {
    terms_pre="By continuing, you agree to the ", terms="Terms and Conditions",
    close_h="Stop losing money on creators. <em>Book your guaranteed first campaign.</em>", close_p="Paste your store link and see your plan and guaranteed sales in seconds. If we miss it, the difference comes back in cash. Take your sales to the moon.",
    related="Related pages", faq_h="Frequently asked questions", home="Home", tagline="Take your sales to the moon.",
-   ladder_h="First campaign $1,000. <em>Sales guaranteed.</em>",
-   ladder_sub="Pay $1,000, get at least $1,000 back in sales. Every campaign after that, the guarantee grows: 2X, then 3X.",
+   ladder_h="First campaign $1,000.<br><em>Sales guaranteed.</em>",
+   ladder_sub="Pay $1,000, get at least $1,000 back in sales. Every campaign after that, the guarantee grows: 2X, then 3X. From the fourth, there's no ceiling.",
    ladder=[("First campaign", "$1,000", "$1,000", "1X", 33), ("Second campaign", "$2,000", "$4,000", "2X", 66), ("Third campaign", "$3,000", "$9,000", "3X", 100)],
-   ladder_total="Run all three: you pay $6,000, with $14,000 in guaranteed sales.",
+   ladder_moon=("Fourth and beyond", "Budget", "You choose", "Your sales", "To the moon", "Built with you, with a target set together."),
+   ladder_total="Run the first three: you pay $6,000, with $14,000 in guaranteed sales.",
    pay="You pay", guaranteed="Guaranteed sales",
-   ladder_note="If your first campaign brings less than $1,000 in sales, we refund the difference in cash. Bigger budget? We work with you through our bigger-brands process.",
+   ladder_note="If your first campaign brings less than $1,000 in sales, we refund the difference in cash. From the fourth campaign, we set the plan and target with you.",
    inc_h="What every campaign includes", inc=["Creator fees", "Ad budget", "AI creator selection", "A discount code per creator", "Direct store connection to count every order", "End-to-end campaign management"],
    sells_h="Influencer marketing that actually <em>sells.</em>", sells_sub="Not one dollar goes to a creator who doesn't sell.",
    sells=[("We pick who sells, not who's famous", "Followers don't pay your bills. The AI picks creators whose audience buys products like yours."),
@@ -264,9 +266,13 @@ def b_spotlight(c, d):
 def b_ladder(c, d):
     t = T[c.lang]
     i, hd = head2(c, d.get("h2") or t["ladder_h"], t["ladder_sub"], center=True)
-    cards = "".join(f'''<li class="tierc{' top' if k == 2 else ''}" style="--k:{k}">{'<span class="tmoon" aria-hidden="true"></span>' if k == 2 else ''}<div class="tc-in"><div class="tc-h"><span>{a}</span><b dir="ltr">{x}</b></div>
+    cards = "".join(f'''<li class="tierc{' top' if k == 2 else ''}" style="--k:{k}"><div class="tc-in"><div class="tc-h"><span>{a}</span><b dir="ltr">{x}</b></div>
 <p class="tc-l">{t['pay']}</p><p class="tc-v">{pay}</p><p class="tc-l">{t['guaranteed']}</p><p class="tc-g">{g}</p></div><span class="meter" aria-hidden="true"><i style="width:{w}%"></i></span></li>'''
         for k, (a, pay, g, x, w) in enumerate(t["ladder"]))
+    a, bl, bv, sl, sv, n = t["ladder_moon"]
+    stars = "".join(f'<i style="inset-inline-start:{x}%;top:{y}%;opacity:{o}"></i>' for x, y, o in [(8, 42, .7), (22, 18, .5), (33, 66, .9), (45, 30, .6), (54, 74, .8), (14, 80, .4), (59, 14, .5)])
+    cards += f'''<li class="tierc tsky" style="--k:3"><span class="tstars" aria-hidden="true">{stars}</span><svg class="tcres" viewBox="0 0 120 120" aria-hidden="true"><defs><radialGradient id="tmg" cx="40%" cy="38%"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#e9e4ff"/><stop offset="1" stop-color="#c9bdf7"/></radialGradient><mask id="tmm"><rect width="120" height="120" fill="#fff"/><circle cx="82" cy="44" r="40" fill="#000"/></mask></defs><circle cx="60" cy="60" r="44" fill="url(#tmg)" mask="url(#tmm)"/></svg><div class="tc-in"><div class="tc-h"><span>{a}</span><b dir="ltr">∞X</b></div>
+<p class="tc-l">{bl}</p><p class="tc-v">{bv}</p><p class="tc-l">{sl}</p><p class="tc-g">{sv}</p></div><span class="meter" aria-hidden="true"><i style="width:100%"></i></span><p class="tc-n">{n}</p></li>'''
     inc = "".join(f"<li>{x}</li>" for x in t["inc"])
     return f'''<section class="ladderwrap"><div class="wrap sec">{hd}<ol class="ladder">{cards}</ol>
 <p class="total">{t['ladder_total']}</p><p class="note center">{t['ladder_note']}</p>
@@ -832,7 +838,7 @@ def extras(root):
 Key facts:
 - First campaign: 3,750 SAR in Saudi Arabia ($1,000 elsewhere). Covers creator fees, ad spend and campaign management.
 - Guarantee: the first campaign brings at least its price in sales (1X), or the difference is refunded in cash. Gross sales are counted; returns are not deducted. No conditions on the brand.
-- Next campaigns: 7,500 SAR with 2X guaranteed (15,000 SAR in sales), then 11,250 SAR with 3X guaranteed (33,750 SAR in sales). Bigger budgets go through a bigger-brands process.
+- Next campaigns: 7,500 SAR with 2X guaranteed (15,000 SAR in sales), then 11,250 SAR with 3X guaranteed (33,750 SAR in sales). From the fourth campaign the brand chooses the budget, and the plan and target are set together.
 - Creators are selected by HeyMoon's AI on sales performance, not follower count. Brands do not pick creators.
 - Sales are measured with a discount code per creator plus a direct store connection (Salla, Zid, Shopify, Magento and more).
 - Fit: any online store with more than 5,000 monthly visitors.
