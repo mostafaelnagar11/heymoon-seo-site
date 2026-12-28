@@ -57,7 +57,7 @@ T = {
  AR: dict(start="ابدأ", login="تسجيل الدخول", other="English", other_lang=EN, menu="القائمة", arrow="←",
    placeholder="yourstore.com", input_label="رابط متجرك أو اسم علامتك",
    terms_pre="بالمتابعة، فإنك توافق على ", terms="الشروط والأحكام",
-   close_h="لا تخسر ريال ثاني على المشاهير. <em>احجز أول حملة مضمونة.</em>", close_p="شاركنا رابط متجرك، وخلال ثواني تشوف خطتك ورقم مبيعاتك المضمون. وإذا ما وصلناه، الفرق يرجع لك كاش. خلي مبيعاتك توصل القمر.",
+   close_h="لا تخسر ريال ثاني على المؤثرين. <em>احجز أول حملة مضمونة.</em>", close_p="شاركنا رابط متجرك، وخلال ثواني تشوف خطتك ورقم مبيعاتك المضمون. وإذا ما وصلناه، الفرق يرجع لك كاش. خلي مبيعاتك توصل القمر.",
    related="صفحات ذات صلة", faq_h="أسئلة شائعة", home="الرئيسية", tagline="خل مبيعاتك توصل القمر",
    ladder_h="أول حملة بـ 3,750 ريال.<br><em>ومبيعات مضمونة.</em>",
    ladder_sub="تدفع 3,750 ريال، وترجع لك مبيعات بـ 3,750 ريال على الأقل. وكل حملة بعدها يكبر الضمان: 2X ثم 3X. ومن الحملة الرابعة، ما فيه سقف.",
@@ -66,22 +66,22 @@ T = {
    ladder_total="شغّل أول ثلاث حملات: تدفع 22,500 ريال، ومبيعاتك المضمونة 52,500 ريال.",
    pay="تدفع", guaranteed="مبيعات مضمونة",
    ladder_note="إذا جابت أول حملة مبيعات أقل من 3,750 ريال، نرجع لك الفرق كاش. ومن الحملة الرابعة، نحدد الخطة والهدف معك.",
-   inc_h="وش تشمل كل حملة؟", inc=["أجور المشاهير", "ميزانية الإعلانات", "اختيار المشاهير بالذكاء الاصطناعي", "كود خصم لكل مشهور", "ربط مباشر مع متجرك لحساب كل طلب", "إدارة الحملة من أولها لآخرها"],
-   sells_h="تسويق المشاهير، بس صار <em>يبيع.</em>", sells_sub="ولا ريال يروح على مشهور ما يبيع.",
-   sells=[("نختار اللي يبيع، مو اللي مشهور", "عدد المتابعين ما يدفع فواتيرك. الذكاء الاصطناعي يختار المشاهير اللي جمهورهم يشتري منتجات مثل منتجك."),
-          ("كل طلب له اسم", "كود لكل مشهور وربط مباشر مع متجرك. تعرف مين باع، وكم باع، بالريال."),
-          ("اللي ما يبيع، يطلع", "نكبّر المشاهير اللي يجيبون طلبات، ونوقف اللي ما يبيعون، أثناء الحملة نفسها.")],
+   inc_h="وش تشمل كل حملة؟", inc=["أجور المؤثرين", "ميزانية الإعلانات", "اختيار المؤثرين بالذكاء الاصطناعي", "كود خصم لكل مؤثر", "ربط مباشر مع متجرك لحساب كل طلب", "إدارة الحملة من أولها لآخرها"],
+   sells_h="تسويق المؤثرين، بس صار <em>يبيع.</em>", sells_sub="ولا ريال يروح على مؤثر ما يبيع.",
+   sells=[("نختار اللي يبيع، مو اللي مشهور", "عدد المتابعين ما يدفع فواتيرك. الذكاء الاصطناعي يختار المؤثرين اللي جمهورهم يشتري منتجات مثل منتجك."),
+          ("كل طلب له اسم", "كود لكل مؤثر وربط مباشر مع متجرك. تعرف مين باع، وكم باع، بالريال."),
+          ("اللي ما يبيع، يطلع", "نكبّر المؤثرين اللي يجيبون طلبات، ونوقف اللي ما يبيعون، أثناء الحملة نفسها.")],
    cmp_h="كبّر <em>مبيعاتك</em>، مو مشاهداتك.", cmp_them="الطريقة المعتادة", cmp_us="مع هاي مون",
-   cmp=[("الاختيار", "تختار المشاهير بالتخمين وعدد المتابعين", "الذكاء الاصطناعي يختار المشاهير اللي يبيعون لمتجرك"),
+   cmp=[("الاختيار", "تختار المؤثرين بالتخمين وعدد المتابعين", "الذكاء الاصطناعي يختار المؤثرين اللي يبيعون لمتجرك"),
         ("القياس", "تدفع على المنشور وتنتظر", "نقيس الحملة بالطلبات، مو بالمشاهدات"),
-        ("التتبع", "ما تعرف مين جاب لك عميل", "كل مشهور له كود، وكل طلب ينحسب في متجرك"),
+        ("التتبع", "ما تعرف مين جاب لك عميل", "كل مؤثر له كود، وكل طلب ينحسب في متجرك"),
         ("الالتزام", "ما أحد يضمن لك ريال", "نضمن مبيعات أول حملة، أو الفرق يرجع لك كاش"),
         ("النمو", "كل حملة تبدأ من الصفر", "كل ما كبرت حملتك، كبر الضمان لضعفين ثم ثلاثة أضعاف"),
         ("الإدارة", "تدوّر وتفاوض وتتابع بنفسك", "ندير الحملة عنك من أولها لآخرها")],
    fit_h="هاي مون لك إذا:", fit=["عندك متجر إلكتروني (سلة، زد، شوبيفاي، ماجنتو أو متجر خاص)", "يزوره أكثر من 5,000 زائر في الشهر", "جاهز تبدأ بأول حملة قيمتها 3,750 ريال"],
    fit_note="ما فيه فئات مستبعدة، وما فيه شروط ثانية عليك.",
    logos_h="علامات تبيع مع هاي مون", cases_h="أرقام، <em>مو وعود</em>", read_case="اقرأ القصة", all_cases="كل قصص النجاح",
-   toc_h="في هذه الصفحة", mid_h="لا تخسر ريال ثاني على المشاهير. شوف رقمك المضمون قبل ما تدفع.", mid_btn="احجز أول حملة مضمونة", call="اتصل",
+   toc_h="في هذه الصفحة", mid_h="لا تخسر ريال ثاني على المؤثرين. شوف رقمك المضمون قبل ما تدفع.", mid_btn="احجز أول حملة مضمونة", call="اتصل",
    call_h="كلّمنا على واتساب", call_p="فريقنا يرد على أسئلتك عن أول حملة.", wa="واتساب", wa_cta="كلّمنا على واتساب", wa_msg="مرحبا هاي مون، أبغى أبدأ أول حملة مضمونة لمتجري.", wa_code="الكود",
    startcard_h="ابدأ برابط متجرك", startcard_p="أسرع طريق: شاركنا الرابط وتوصلك خطتك مسعّرة.",
    phase="المرحلة", target="هدف المبيعات", status="الحالة", asof="الأرقام كما وردت في قصة العميل، بتواريخها.",
@@ -190,7 +190,7 @@ MOON = '<span class="moon" aria-hidden="true"></span>'
 def sky(c):
     A = c.lang == AR
     cards = (["سلة", "زد", "شوبيفاي", "ماجنتو"] if A else ["Salla", "Zid", "Shopify", "Magento"])
-    lab, code = ("طلب جديد", "كود مشهور") if A else ("New order", "Creator code")
+    lab, code = ("طلب جديد", "كود مؤثر") if A else ("New order", "Creator code")
     items = "".join(f'<li style="--i:{k}"><b>{lab}</b><span>{code} · {p}</span></li>' for k, p in enumerate(cards))
     return f'<div class="sky" aria-hidden="true">{MOON}<ul class="orders">{items}</ul></div>'
 
@@ -399,12 +399,12 @@ def b_contact(c, d):
 STORY = {
  AR: dict(h="من رابط متجرك، <em>لين توصل المبيعات للقمر</em>", sub="هذا اللي يصير بعد ما تشاركنا الرابط. أنت توافق مرة وحدة بس.",
    steps=[("تشاركنا رابط متجرك", "هاي مون يقرأ منتجاتك وأسعارك وأسلوب متجرك والأسواق اللي توصل لها، في حدود 15 ثانية."),
-          ("الوكلاء يقرؤون ويختارون", "MoonShot يقرأ متجرك، MoonMatch يختار مشاهير جمهورهم يشتري، MoonSearch يفحصهم، وMoonScore يتأكد إن الضمان ممكن."),
-          ("الخطة توصلك مسعّرة", "الأسواق والمشاهير والبريف ورقم المبيعات المضمون. تشوف كل شي قبل ما تدفع ريال."),
-          ("الطلبات تطلع للقمر", "كل طلب بكود مشهور ينحسب من متجرك. لما توصل الحملة 80% من هدفها، نجهّز الحملة اللي بعدها.")],
-   s1=("رابط متجرك", "يقرأ متجرك..."), s2=[("MoonShot AI", "قرأ 60 صفحة منتج"), ("MoonMatch AI", "طابق جمهورك"), ("MoonSearch AI", "فحص المشاهير"), ("MoonScore AI", "الضمان ممكن")],
-   s3=dict(t="خطتك جاهزة", rows=[("الأسواق", "السعودية · الإمارات"), ("المشاهير", "يختارهم الذكاء الاصطناعي"), ("تدفع", "3,750 ريال"), ("مبيعات مضمونة", "3,750 ريال")], btn="ابدأ الحملة"),
-   s4=dict(t="مبيعات الحملة", goal="الهدف 3,750 ريال", pct="80% من الهدف", next="نجهّز حملتك الثانية", order="طلب جديد", code="كود مشهور", ex="مثال توضيحي")),
+          ("الوكلاء يقرؤون ويختارون", "MoonShot يقرأ متجرك، MoonMatch يختار مؤثرين جمهورهم يشتري، MoonSearch يفحصهم، وMoonScore يتأكد إن الضمان ممكن."),
+          ("الخطة توصلك مسعّرة", "الأسواق والمؤثرين والبريف ورقم المبيعات المضمون. تشوف كل شي قبل ما تدفع ريال."),
+          ("الطلبات تطلع للقمر", "كل طلب بكود مؤثر ينحسب من متجرك. لما توصل الحملة 80% من هدفها، نجهّز الحملة اللي بعدها.")],
+   s1=("رابط متجرك", "يقرأ متجرك..."), s2=[("MoonShot AI", "قرأ 60 صفحة منتج"), ("MoonMatch AI", "طابق جمهورك"), ("MoonSearch AI", "فحص المؤثرين"), ("MoonScore AI", "الضمان ممكن")],
+   s3=dict(t="خطتك جاهزة", rows=[("الأسواق", "السعودية · الإمارات"), ("المؤثرين", "يختارهم الذكاء الاصطناعي"), ("تدفع", "3,750 ريال"), ("مبيعات مضمونة", "3,750 ريال")], btn="ابدأ الحملة"),
+   s4=dict(t="مبيعات الحملة", goal="الهدف 3,750 ريال", pct="80% من الهدف", next="نجهّز حملتك الثانية", order="طلب جديد", code="كود مؤثر", ex="مثال توضيحي")),
  EN: dict(h="From your store link <em>to sales on the moon</em>", sub="Here's what happens after you paste the link. You approve once.",
    steps=[("You paste your store link", "HeyMoon reads your products, prices, voice and the markets you ship to, in about 15 seconds."),
           ("The agents read and pick", "MoonShot reads your store, MoonMatch picks creators whose audience buys, MoonSearch vets them, MoonScore checks the guarantee works."),
@@ -445,8 +445,8 @@ def b_bignums(c, d):
     return '<section class="band night bign"><span class="moon" aria-hidden="true"></span><div class="wrap sec"><h2 id="%s">%s</h2><ul>%s</ul></div></section>' % (c.sid(h), h, li)
 
 CT = {
- AR: dict(watch="شاهد الحملة", watch_h="المشاهير اللي <em>باعوا</em>، بأكوادهم", watch_sub="مقاطع حقيقية من الحملة. اضغط على أي مقطع عشان تسمع الصوت.",
-   sound="اضغط للصوت", trail_h="كل طلب له اسم: <em>هذا مسار الكود</em>", trail=[("المشهور ينشر", "بأسلوبه، لجمهوره"), ("كود خاص فيه", ""), ("العميل يطلب", "الكود يمشي معه لين الدفع"), ("ينحسب للمرحلة", "من المتجر مباشرة، مو من تقرير")],
+ AR: dict(watch="شاهد الحملة", watch_h="المؤثرين اللي <em>باعوا</em>، بأكوادهم", watch_sub="مقاطع حقيقية من الحملة. اضغط على أي مقطع عشان تسمع الصوت.",
+   sound="اضغط للصوت", trail_h="كل طلب له اسم: <em>هذا مسار الكود</em>", trail=[("المؤثر ينشر", "بأسلوبه، لجمهوره"), ("كود خاص فيه", ""), ("العميل يطلب", "الكود يمشي معه لين الدفع"), ("ينحسب للمرحلة", "من المتجر مباشرة، مو من تقرير")],
    codes_lbl="أكواد ظاهرة في مقاطع الحملة", chart_h="المراحل: <em>كل هدف أكبر من اللي قبله</em>", chart_sub="كل مرحلة لها هدف مبيعات، واللي بعدها تبدأ لما تقرب الحالية من هدفها.",
    phase="المرحلة", target="الهدف", calc_h="وش يعني هذا <em>لمتجرك؟</em>", calc_sub="كل العلامات هنا بدأت من نفس النقطة: أول حملة مضمونة. اختر حملتك وشوف الأرقام.",
    tabs=["الحملة الأولى", "الحملة الثانية", "الحملة الثالثة"], pay="تدفع", get="مبيعات مضمونة", calc_cta="احجز أول حملة مضمونة",
@@ -554,7 +554,7 @@ def faq_items_of(blocks, lang):
 def b_proofclips(c):
     A = c.lang == AR; t = T[c.lang]
     h = "مقاطع حقيقية. أكواد حقيقية. <em>طلبات حقيقية.</em>" if A else "Real clips. Real codes. <em>Real orders.</em>"
-    sub = ("مو إعلانات مصوّرة في استوديو. هذي مقاطع من حملات شغّلناها لعلامات تبيع في الخليج، وكل مشهور فيها له كود ينحسب عليه كل طلب."
+    sub = ("مو إعلانات مصوّرة في استوديو. هذي مقاطع من حملات شغّلناها لعلامات تبيع في الخليج، وكل مؤثر فيها له كود ينحسب عليه كل طلب."
            if A else "Not studio ads. These are clips from campaigns we ran for brands selling in the Gulf, and every creator in them has a code that every order is counted against.")
     i, hd = head2(c, h, sub)
     picks = [("dkny", 0), ("maison-safqa", 1), ("rightbite", 0)]
@@ -573,7 +573,7 @@ def b_promise(c):
         h = "الضمان مكتوب: <em>مبيعات، أو كاش</em>"
         promise = "أول حملة بـ 3,750 ريال. إذا جابت مبيعات أقل من 3,750 ريال، نرجّع لك الفرق كاش."
         ex_h = "مثال واضح"; ex = [("تدفع", "3,750 ريال"), ("الحملة تجيب", "3,000 ريال مبيعات"), ("يرجع لك", "750 ريال كاش")]
-        inc_h = "الـ 3,750 ريال تشمل"; inc = ["أجور المشاهير", "ميزانية الإعلان", "إدارة الحملة كاملة من هاي مون"]
+        inc_h = "الـ 3,750 ريال تشمل"; inc = ["أجور المؤثرين", "ميزانية الإعلان", "إدارة الحملة كاملة من هاي مون"]
         nocond = "بدون شروط عليك: ما نطلب منك أقوى عرض ولا مخزون معيّن."
         why_h = "ليش نقدر نضمن؟"
         why = "لأن الذكاء الاصطناعي يفحص متجرك وزياراته قبل ما يعطيك الرقم. نقبل المتاجر اللي الأرقام تقول إنها بتبيع، والمخاطرة علينا مو عليك."
@@ -605,14 +605,14 @@ def home_body(c):
                  ("MOONSCORE AI", "Checking traffic against the guarantee floor", "Whether HeyMoon can guarantee sales")])
     rows = "".join(f'<li><span class="agent">{a}</span><span>{b}</span><span class="out">{o}</span></li>' for a, b, o in run_rows)
     steps = ([("شاركنا رابط متجرك", "هاي مون يقرأ الكتالوج والأسعار والأسلوب والأسواق اللي توصل لها."),
-              ("توصلك الخطة مسعّرة", "الأسواق والمشاهير والمنتجات والبريف، مع رقم المبيعات المضمون."),
+              ("توصلك الخطة مسعّرة", "الأسواق والمؤثرين والمنتجات والبريف، مع رقم المبيعات المضمون."),
               ("تبدأ أول حملة", "دفعة وحدة بـ 3,750 ريال تشمل كل شي."),
-              ("المبيعات توصل للرقم", "كود لكل مشهور وربط مباشر مع متجرك، ونحسب كل طلب.")] if A else
+              ("المبيعات توصل للرقم", "كود لكل مؤثر وربط مباشر مع متجرك، ونحسب كل طلب.")] if A else
              [("Paste your store link", "HeyMoon reads the catalogue, prices, voice and the markets you ship to."),
               ("The plan arrives, priced", "Markets, creators, products and the brief, with the sales figure it guarantees."),
               ("You start your first campaign", "One payment of $1,000 that covers everything."),
               ("Sales land on the number", "A code per creator and a direct store connection, so every order is counted.")])
-    run_h = ("رابط واحد. <em>الحملة كاملة.</em>", "شاركنا رابط متجرك. يبني هاي مون حملة مشاهير كاملة حول اللي تبيعه، ويضمن المبيعات.") if A else \
+    run_h = ("رابط واحد. <em>الحملة كاملة.</em>", "شاركنا رابط متجرك. يبني هاي مون حملة مؤثرين كاملة حول اللي تبيعه، ويضمن المبيعات.") if A else \
             ("One link. <em>The whole campaign.</em>", "Paste your store link. HeyMoon builds a complete creator campaign around what you sell, and guarantees the sales.")
     sample = "تشغيل تجريبي" if A else "A sample run"
     agents_line = "أربعة وكلاء يقرؤون متجرك" if A else "Four agents read your store"
@@ -623,12 +623,12 @@ def home_body(c):
         return f'<section class="wrap sec">{hd}<div class="{g}">{"".join(card_link(c, x) for x in ids)}</div></section>'
     hub_link = lambda pid, label: f'<p class="wrap more-row"><a class="tlink dark" href="{c.link(pid)}">{label} {t["arrow"]}</a></p>'
     integ = sec("متجرك على سلة أو زد أو شوبيفاي أو ماجنتو؟ <em>كل طلب ينحسب.</em>" if A else "On Salla, Zid, Shopify or Magento? <em>Every order counts.</em>", ["salla", "zid", "shopify", "magento"],
-                "كل مشهور له كود خصم، وكل طلب ينحسب من متجرك مباشرة." if A else "Every creator gets a discount code, and every order is counted straight from your store.")
-    mk = sec("مشاهير يبيعون في <em>سوقك</em>، مو في سوق غيرك" if A else "Creators who sell in <em>your</em> market, not someone else's", ["saudi", "uae", "kuwait"])
+                "كل مؤثر له كود خصم، وكل طلب ينحسب من متجرك مباشرة." if A else "Every creator gets a discount code, and every order is counted straight from your store.")
+    mk = sec("مؤثرين يبيعون في <em>سوقك</em>، مو في سوق غيرك" if A else "Creators who sell in <em>your</em> market, not someone else's", ["saudi", "uae", "kuwait"])
     ind = sec("أزياء، عطور، تجميل، أكل صحي. <em>نعرف وش يبيع في فئتك.</em>" if A else "Fashion, perfume, beauty, food. <em>We know what sells in yours.</em>", ["fashion", "perfumes", "beauty", "food"]) + hub_link("industries", "كل القطاعات" if A else "All industries")
     faq_list = [C.FAQ_COST, C.FAQ_MISS, C.FAQ_CHOOSE, C.FAQ_WHO, C.FAQ_MEASURE, C.FAQ_NEXT, C.FAQ_FIT]
     faq_html = b_faq(c, {"items": faq_list}) + hub_link("faq", "كل الأسئلة" if A else "All questions")
-    res = sec("قبل ما تدفع ريال على مشهور، <em>اقرأ هذا</em>" if A else "Before you spend a dollar on a creator, <em>read this</em>", ["guide-cost", "guide-measure", "compare-agency"])
+    res = sec("قبل ما تدفع ريال على مؤثر، <em>اقرأ هذا</em>" if A else "Before you spend a dollar on a creator, <em>read this</em>", ["guide-cost", "guide-measure", "compare-agency"])
     return f'''<section class="hero" id="start">{sky(c)}<div class="wrap narrow"><p class="kicker">{t['tagline']}</p><h1>{d['h1']}</h1><p class="lead">{d['lead']}</p>{chatbar(c, 0)}<p class="hcall">{"تفضّل تكلّم شخص؟" if A else "Rather talk to a person?"} <a class="wa" {wa_attrs(c)}>{t['wa_cta']}</a></p></div></section>
 {b_logos(c, {})}
 {b_proofclips(c)}

@@ -11,7 +11,7 @@ html[dir=ltr] .dots{left:auto;right:-140px;-webkit-mask:radial-gradient(circle a
 .tag{font-size:26px;color:#c4b5fd;font-weight:700;margin-bottom:10px}
 h1{font-weight:700;font-size:72px;line-height:1.25} h1 em{font-style:normal;background:linear-gradient(90deg,#c4b5fd,#a855f7);-webkit-background-clip:text;color:transparent;padding-bottom:10px;box-decoration-break:clone}
 p.sub{font-size:28px;color:#cfc9ee}"""
-pages = {"ar": ('rtl', arw, 'خل مبيعاتك توصل القمر', 'حملة مشاهير في 15 ثانية.<br><em>ومبيعات مضمونة.</em>','أول حملة بـ 3,750 ريال. ما وصلت المبيعات؟ نرجّع الفرق كاش.'),
+pages = {"ar": ('rtl', arw, 'خل مبيعاتك توصل القمر', 'حملة مؤثرين في 15 ثانية.<br><em>ومبيعات مضمونة.</em>','أول حملة بـ 3,750 ريال. ما وصلت المبيعات؟ نرجّع الفرق كاش.'),
          "en": ('ltr', enw, 'Take your sales to the moon.', 'A creator campaign in 15 seconds.<br><em>And guaranteed sales.</em>','First campaign $1,000. Less in sales? We refund the difference in cash.')}
 async def m():
     async with async_playwright() as p:

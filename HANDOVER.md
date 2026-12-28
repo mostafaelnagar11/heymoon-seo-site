@@ -118,3 +118,6 @@ The campaign clips and the "How it works" steps sit in one phone mockup, an iPho
 
 ## Price ladder (28 Dec 2026)
 The ladder has a fourth card ("Fourth and beyond", budget chosen by the brand, target set together) and new wording, in Arabic and English, on all 32 pages that show it. Unlike the design polish, this changes copy and HTML: `b_ladder()` and the `ladder_*` texts in `source/build.py`. `llms.txt` says the same.
+
+## Arabic wording: مؤثرين, not مشاهير (28 Dec 2026)
+Team rule for all Arabic copy: مؤثرين / مؤثر in place of مشاهير / مشهور, including titles, descriptions, terms and the Arabic share image. Kept on purpose: "مو اللي مشهور" (it means "famous"), and the glossary lines that name إعلانات المشاهير as the other common term. SEO to check: search demand for each word.
